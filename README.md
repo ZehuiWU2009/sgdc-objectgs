@@ -6,9 +6,29 @@
   <img alt="license" src="https://img.shields.io/badge/license-Apache--2.0-green.svg">
   <img alt="Computers & Graphics 2026" src="https://img.shields.io/badge/Computers_%26_Graphics-2026-red.svg">
   <img alt="visitors" src="https://komarev.com/ghpvc/?username=yuweidong&repo=sgdc-gs&label=Visitors&color=blue">
+  <a href="https://doi.org/10.1016/j.cag.2026.104860"><img alt="DOI" src="https://img.shields.io/badge/DOI-10.1016%2Fj.cag.2026.104860-blue.svg"></a>
 </p>
 
 > **Note on implementations:** This repo is the **anchor-based** instantiation of SGDC, built on top of [ObjectGS](https://github.com/RuijieZhu94/ObjectGS/). A **primitive-based** instantiation of SGDC on [Gaussian Grouping](https://github.com/lkeab/gaussian-grouping/) lives at [sgdc-gs](https://github.com/yuweidong/sgdc-gs/). 
+
+## Publication
+
+This repository implements the anchor-based instantiation of the method described in:
+
+> Weidong Yu, Zehui Wu, Jing Lu. *Semantic-guided density control for compact semantic 3D Gaussian splatting.* Computers & Graphics, Volume 142, Article 104860, February 2027. https://doi.org/10.1016/j.cag.2026.104860
+
+```bibtex
+@article{yu2027semantic,
+  title   = {Semantic-guided density control for compact semantic 3D Gaussian splatting},
+  author  = {Yu, Weidong and Wu, Zehui and Lu, Jing},
+  journal = {Computers \& Graphics},
+  volume  = {142},
+  pages   = {104860},
+  year    = {2027},
+  month   = feb,
+  doi     = {10.1016/j.cag.2026.104860}
+}
+```
 
 ## Recognition
 
